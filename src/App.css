@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.app-container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.city-list {
+    margin-bottom: 30px;
+}
+
+.city-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #eeeeee;
+}
+
+.forecast-card {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #eeeeee;
+}
+
+.summary {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.back-button {
+    margin-left: 10px;
+}
+
+.details-section {
+    margin-top: 300px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
